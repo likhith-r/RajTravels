@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Raj Travels – Corporate Cab Services</title>
+  <meta charset="UTF-8">
+  <title>Raj Travels | Corporate Cab Services</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -9,46 +10,97 @@
 
 <header>
   <h1>🚖 Raj Travels</h1>
-  <p>Corporate Cab & Employee Transport Services</p>
+  <p>Corporate Cab & Travel Management Solutions</p>
 </header>
 
-<section>
-  <h2>Who We Are</h2>
+<section class="about">
+  <h2>About Raj Travels</h2>
   <p>
-    Raj Travels provides safe, reliable, and on-time cab services for
-    corporate companies such as Bosch. We specialize in employee
-    pickup & drop, office transportation, and long-term contracts.
+    Raj Travels is a trusted corporate transportation and travel solutions
+    provider, delivering safe, reliable, and technology-driven services to
+    companies like <b>Bosch</b>. We specialize in employee transportation,
+    travel management, and custom travel software solutions.
   </p>
 </section>
 
-<section>
-  <h2>Our Services</h2>
-  <div class="card">✔ Corporate Employee Pickup & Drop</div>
-  <div class="card">✔ Office Cab Services (Daily / Monthly)</div>
-  <div class="card">✔ AC & Non-AC Vehicles</div>
-  <div class="card">✔ Trained Drivers & GPS Enabled Cabs</div>
+<section class="departments">
+  <h2>Our Departments</h2>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="openTab('management')">Management</button>
+    <button class="tab-btn" onclick="openTab('development')">Development</button>
+    <button class="tab-btn" onclick="openTab('consultancy')">Travel Consultancy</button>
+  </div>
+
+  <div id="management" class="tab-content active">
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Management">
+    <p>
+      Our Travel Management team handles end-to-end corporate travel operations,
+      including employee cab scheduling, compliance, vendor coordination, and
+      SLA-driven service delivery.
+    </p>
+  </div>
+
+  <div id="development" class="tab-content">
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Development">
+    <p>
+      Our in-house development team builds travel booking applications,
+      dashboards, route optimization tools, and corporate mobility platforms
+      tailored for enterprise clients.
+    </p>
+  </div>
+
+  <div id="consultancy" class="tab-content">
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="Consultancy">
+    <p>
+      We provide expert travel consultancy services to help organizations
+      optimize costs, improve employee safety, and streamline corporate
+      mobility strategies.
+    </p>
+  </div>
 </section>
 
-<section>
-  <h2>Why Choose Us?</h2>
-  <div class="card">🕒 On-Time & Reliable Service</div>
-  <div class="card">🛡️ Safety & Compliance Focused</div>
-  <div class="card">🏢 Trusted by Corporate Clients</div>
+<section class="fleet">
+  <h2>Our Fleet</h2>
+  <div class="fleet-cards">
+    <div class="fleet-card">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a" alt="Innova">
+      <p>Toyota Innova</p>
+    </div>
+    <div class="fleet-card">
+      <img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9" alt="Dzire">
+      <p>Swift Dzire</p>
+    </div>
+    <div class="fleet-card">
+      <img src="https://images.unsplash.com/photo-1621993202323-f438eec934ed" alt="Etios">
+      <p>Toyota Etios</p>
+    </div>
+  </div>
+</section>
+
+<section class="clients">
+  <h2>Our Clients</h2>
+  <p>🏢 Bosch (Corporate Transportation Partner)</p>
 </section>
 
 <section class="contact">
   <h2>Contact Us</h2>
-  <p>📞 +91 9XXXXXXXXX</p>
-  <p>📧 rajtravels@gmail.com</p>
-
-  <a class="btn" href="https://wa.me/919XXXXXXXXX" target="_blank">
-    📲 Enquire on WhatsApp
-  </a>
+  <p class="highlight">📞 9986530669</p>
+  <p class="highlight">📧 rajukl68@yahoo.co.in</p>
 </section>
 
 <footer>
-  <p>© 2026 Raj Travels | Corporate Cab Services</p>
+  <p>© 2026 Raj Travels | Corporate Cab & Travel Solutions</p>
 </footer>
+
+<script>
+function openTab(tabId) {
+  document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+  document.getElementById(tabId).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
 
 </body>
 </html>
